@@ -6,10 +6,13 @@ The plan is to cover various topics to initially include.
 * Navigation bars top and bottom
 * Timers -- NSTimer()
 
-NSTimer()
+**NSTimer()**
 The goal of this lesson is to build a stop watch using NSTimer() api:
-‘’’ swift
-timer = NSTimer.scheduledTimerWithTimeInterval(<#T##ti: NSTimeInterval##NSTimeInterval#>, target: <#T##AnyObject#>, selector: <#T##Selector#>, userInfo: <#T##AnyObject?#>, repeats: <#T##Bool#>)
-‘’’
 
-**
+```Swift
+timer = NSTimer.scheduledTimerWithTimeInterval(<#T##ti: NSTimeInterval##NSTimeInterval#>, target:   <#T##AnyObject#>, selector: <#T##Selector#>, userInfo: <#T##AnyObject?#>, repeats: <#T##Bool#>)
+```
+**time interval - the time that passes before the event is fired
+**target - is the object we are working within the view controller, to access it we need to use self.
+**selector - function or method we want to run once the timer its the time interval
+**userinfo - additional user info
