@@ -8,6 +8,7 @@ The plan is to cover various topics to initially include.
 
 **NSTimer()**
 The goal of this lesson is to build a stop watch using NSTimer() api:
+[Apple Docs Info](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/Foundation/Classes/NSTimer_Class/)
 
 ```Swift
 timer = NSTimer.scheduledTimerWithTimeInterval(<#T##ti: NSTimeInterval##NSTimeInterval#>, target:   <#T##AnyObject#>, selector: <#T##Selector#>, userInfo: <#T##AnyObject?#>, repeats: <#T##Bool#>)
