@@ -10,7 +10,6 @@ The Potty Time App, came about due to a request from my wife to help my daughter
 * **Top 3 Solutions:**
   * Ability for Parent to easily set recommended time intervals for reminders
   * Ability for Parent to log successful/ failed potty attempts
+  * Ability to complete actions on a simple App (iOS Preferred) 
 
-
-
-is an effort for me to help out my 4 year old daughter to stay consistent in going to the bathroom. The app is targeted 
+##The Potty App Project
