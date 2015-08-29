@@ -20,5 +20,5 @@ The Potty Time App, came about due to a request from my wife to help my daughter
   * Time needs to be the major facing component of the UI
 * **Feature Set 2:**
   * Ability for parent to log potty results [success/fail]
-  * Ability for parent for timer to reset after potty results are entered
+  * Ability for timer to reset after potty results are entered
  
