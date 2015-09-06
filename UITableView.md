@@ -16,4 +16,5 @@ func tableView(tableView: UITableView, numberOfRowsInSection section: Int) {
 func tableView(tableView: UITableView, cellForRowAtIndexPath indexPath: NSIndexPath) {
 <#code#>}
 ```
-* 
+* Define the data collection technique
+  * Array, Dictionary
